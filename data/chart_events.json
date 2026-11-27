@@ -364,5 +364,47 @@
   "why": "AI칩 대장주의 회계 의혹에 마이크론·AMD·브로드컴까지 두 자릿수 하락이 번졌다",
   "url": "https://www.fool.com/coverage/stock-market-today/2026/11/20/stock-market-today-nov-20-nvidia-s-usd2-5-trillion-rout-deepens-as-sec-accounting-probe-adds-to-wall-street-s-ai-sell-off/",
   "v": 2
+ },
+ "KOSPI|2026-10-22": {
+  "title": "한은, 기준금리 3.00% 매파적 동결",
+  "why": "금리인하 기대가 꺾였고 AI 수익성 우려까지 겹쳐 반도체 대형주 매도가 커졌다",
+  "url": "https://kr.investing.com/news/stock-market-news/article-2136715",
+  "v": 2
+ },
+ "KOSPI|2026-11-24": {
+  "title": "엔비디아 이사회, 젠슨 황 CEO 복귀 결정",
+  "why": "AI 대장주 경영 공백이 풀리자 밤사이 美 반도체가 급등했고 삼성전자·하이닉스로 매수가 번졌다",
+  "url": "https://news.nate.com/view/20261124n08440",
+  "v": 2
+ },
+ "SPX|2026-05-06": {
+  "title": "트럼프 \"이란, 핵 포기하고 합의 원해\"",
+  "why": "종전 기대에 유가가 7% 내려 물가 부담이 줄었고, AMD 깜짝 실적도 지수를 끌어올렸다",
+  "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02256646645446624",
+  "v": 2
+ },
+ "SPX|2026-11-23": {
+  "title": "엔비디아 이사회, 젠슨 황 CEO 복귀 결정",
+  "why": "사임 11일 만에 리더십 불확실성이 풀려 시총 1위 엔비디아가 급등하며 지수를 밀어올렸다",
+  "url": "https://247wallst.com/investing/2026/11/24/chip-stocks-just-had-their-fourth-best-day-since-2000/",
+  "v": 2
+ },
+ "NDX|2026-02-06": {
+  "title": "젠슨 황 \"빅테크 AI 투자는 적절·필요\"",
+  "why": "AI 투자 과잉 우려가 누그러져 엔비디아 등 반도체·기술주로 저가 매수가 몰렸다",
+  "url": "https://stocktwits.com/news-articles/markets/equity/nvda-shares-rally-as-huang-says-demand-for-ai-is-sky-high/cZbFYwgR4Fp",
+  "v": 2
+ },
+ "NDX|2026-11-23": {
+  "title": "엔비디아 이사회, 젠슨 황 CEO 복귀 결정",
+  "why": "AI 대장주 경영 공백이 해소되자 엔비디아가 31% 급등하며 기술주 전반을 끌어올렸다",
+  "url": "https://247wallst.com/investing/2026/11/24/chip-stocks-just-had-their-fourth-best-day-since-2000/",
+  "v": 2
+ },
+ "SOX|2026-11-23": {
+  "title": "엔비디아 이사회, 젠슨 황 CEO 복귀 결정",
+  "why": "AI 칩 수요 전망을 둘러싼 불안이 줄어 메모리·장비주까지 매수가 번졌다",
+  "url": "https://247wallst.com/investing/2026/11/24/chip-stocks-just-had-their-fourth-best-day-since-2000/",
+  "v": 2
  }
 }

@@ -118,5 +118,50 @@
   "source": "Benefits and Pensions Monitor",
   "title_ko": "앤트로픽 CEO 'AI 속도조절' 발언에 반도체 급락",
   "summary_ko": "앤트로픽 CEO 다리오 아모데이가 AI 회사들에 능력 개발 속도를 늦추자는 글을 올린 뒤, 9월 14일 필라델피아 반도체지수가 5.2% 떨어졌습니다. 엔비디아(-3%), AMD(-4.5%), 마이크론(-5.4%), ASML(-6%)이 내렸고 S&P 500은 0.5% 하락했습니다. 한국 코스피도 3.3% 내렸고 SK하이닉스는 6.4% 떨어졌습니다."
+ },
+ "https://www.cnbc.com/2026/11/23/anthropic-nvidia-shares.html": {
+  "source": "CNBC",
+  "title_ko": "젠슨 황 CEO 복귀에 기술주 급등",
+  "summary_ko": "젠슨 황이 엔비디아 CEO로 돌아온다고 발표하자 엔비디아 주가가 31.48% 뛰었고 나스닥 종합지수도 6.51% 올랐다. 나스닥은 앞선 한 주 동안 AI 기업 몸값이 너무 높다는 걱정에 10% 떨어졌었다. 같은 날 앤트로픽 주가는 1.43% 내렸다."
+ },
+ "https://www.nbcnews.com/business/markets/stocks-rebound-ai-tech-selloff-nvidia-rcna610833": {
+  "source": "NBC News",
+  "title_ko": "황 복귀 효과, 2025년 이후 최고의 하루",
+  "summary_ko": "미국 주요 지수가 2025년 4월 이후 하루 기준으로 가장 많이 올랐다. 엔비디아는 30% 넘게 올라 하루 만에 시가총액이 약 9,500억 달러 늘었다. 그래도 엔비디아 주가는 10월 6일 최고가보다 30% 낮고, 나스닥 100은 아직 조정 구간에 있다고 전했다."
+ },
+ "https://chipdispatch.com/articles/chip-stocks-give-back-monday-s-gains-as-nvidia-falls-5-9": {
+  "source": "Chip Dispatch",
+  "title_ko": "엔비디아 5.9% 하락, 반도체주 상승분 반납",
+  "summary_ko": "11월 24일 필라델피아 반도체지수가 7.88% 떨어졌고, 엔비디아는 5.86% 내린 155.38달러에 마감했다. 앤트로픽은 81.91달러로 마감해 공모가 83달러 아래로 내려갔다. 같은 날 나스닥 종합지수는 1.48% 내렸지만 다우는 0.85% 올랐다."
+ },
+ "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-november-25-2026/": {
+  "source": "Gotrade",
+  "title_ko": "엔비디아, 반도체 약세 속 5.9% 하락",
+  "summary_ko": "엔비디아는 11월 24일 5.86% 내린 155.38달러에 마감하며 전날 급등분 일부를 돌려줬다. 기사는 반도체·AI주를 함께 판 흐름과 12월에 연준이 금리를 올릴 수 있다는 예상이 다시 커진 점을 이유로 들었다. 같은 날 나스닥 하락폭 1.48%보다 엔비디아가 더 많이 떨어졌다."
+ },
+ "https://www.aljazeera.com/economy/2026/11/25/world-reacts-to-trumps-new-tariffs-as-us-stocks-tumble": {
+  "source": "Al Jazeera (Reuters)",
+  "title_ko": "트럼프 새 관세에 각국 반응, 미 증시 하락",
+  "summary_ko": "트럼프 행정부가 중국·EU 등 주요 교역국 14곳에 새 관세를 매기겠다고 발표했다. 지난 2월 대법원이 기존 글로벌 관세를 무효로 판결한 뒤 진행한 조사에 따른 조치다. 이날 나스닥은 장중 4% 넘게 빠졌다가 0.6% 하락으로 마감했고, S&P 500은 0.25% 내렸다."
+ },
+ "https://www.abc.net.au/news/2026-11-26/nasdaq-ai-tariffs-rattle-markets/107428016": {
+  "source": "ABC News (Reuters)",
+  "title_ko": "AI 매도세에 관세까지, 미 증시 급락",
+  "summary_ko": "수요일 장 초반 AI 관련주가 한꺼번에 떨어지면서 나스닥이 약 4% 밀렸다. 여기에 교역국 14곳에 대한 새 관세안까지 겹치면서 시장 불안이 커졌다. 엔비디아는 8.7%, 필라델피아 반도체지수는 7.3% 떨어졌다."
+ },
+ "https://www.businessday.co.za/markets/2026-11-26-stocks-recover-as-us-tariff-impact-seen-as-limited/": {
+  "source": "BusinessDay (Reuters)",
+  "title_ko": "관세 충격 제한적, 유럽·아시아 증시 반등",
+  "summary_ko": "목요일 유럽과 아시아 증시는 새 미국 관세의 타격이 처음 걱정보다 작다는 평가가 나오면서 올랐다. JP모건 분석가들은 경제 전체에 미치는 영향이 크지 않을 것으로 봤다. 중국은 필요하면 대응하겠다고 했고, 싱가포르는 미국에 관세를 다시 검토해 달라고 요청했다."
+ },
+ "https://247wallst.com/investing/2026/11/26/the-stock-market-is-still-on-track-for-its-best-thanksgiving-week-since-2008/": {
+  "source": "24/7 Wall St.",
+  "title_ko": "추수감사절 주간, 2008년 이후 최고 기록 앞둬",
+  "summary_ko": "S&P 500과 다우지수는 이번 주 약 4% 반등하며 지난주 급락을 일부 만회했다. 기사 작성 시점의 S&P 500 주간 상승률은 1928년 이후 추수감사절 주간 가운데 2008년, 1963년 다음으로 높다. 금요일 반일장에서 S&P 500이 약 7,168 이상으로 마감하면 2008년 이후 최고 기록이 된다."
+ },
+ "https://247wallst.com/investing/2026/11/24/chip-stocks-just-had-their-fourth-best-day-since-2000/": {
+  "source": "24/7 Wall St.",
+  "title_ko": "반도체주, 2000년 이후 네 번째로 큰 하루 상승",
+  "summary_ko": "11월 23일(월) 필라델피아 반도체지수(SOX)는 하루 만에 14.03% 올라 9,588.05로 마감했고, 이는 2000년 이후 네 번째로 큰 하루 상승률입니다. 엔비디아는 이사회가 젠슨 황을 CEO로 복귀시킨 날 31.48% 급등했고, 앞선 주에 10% 넘게 빠졌던 SMH(15.03%)와 SOXX(13.63%)도 크게 반등했습니다. 다만 SOX는 6월 22일 기록한 최고치보다 여전히 약 34.5% 낮으며, 기사는 10월 PCE 물가와 12월 17일 마이크론 실적을 다음 시험대로 꼽았습니다."
  }
 }
