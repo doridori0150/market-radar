@@ -238,5 +238,40 @@
   "source": "The Next Web",
   "title_ko": "오픈AI 매출, 내부 목표보다 20% 미달",
   "summary_ko": "WSJ에 따르면 오픈AI의 11월 연환산 매출은 약 500억 달러로 4분기 목표보다 20% 가까이 낮았고, 11월 중순 나온 GPT-6.2의 미지근한 반응이 주된 이유로 지목됐습니다. 이 보도 뒤 나스닥100 선물이 2% 넘게 빠졌고 코스피는 5%, 닛케이225는 2.7% 내렸습니다. 처음 300억 달러로 계획했던 200억 달러 규모 새 투자 유치도 쉽게 마무리되지 않는 것으로 전해졌습니다."
+ },
+ "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director": {
+  "source": "NVIDIA Newsroom",
+  "title_ko": "엔비디아 이사회, 젠슨 황 CEO 복귀 결정",
+  "summary_ko": "엔비디아 이사회가 젠슨 황을 사장 겸 CEO이자 이사로 즉시 복귀시킨다고 발표했습니다. 이사회는 그가 솔직하게 소명했고 회사를 이끌 능력도 충분하다고 봤으며, 정부 고위층 의견을 들은 결과 국가안보상 위험은 없다고 판단했습니다. 다만 외국 정보기관의 표적이 됐다는 보도는 독립 이사들로 꾸린 위원회가 계속 조사하고, 최고 준법 책임자도 새로 뽑기로 했습니다."
+ },
+ "https://www.techi.com/chip-index-november-2026-third-worst-since-1999-nasdaq-nvidia-close/": {
+  "source": "TECHi",
+  "title_ko": "반도체지수 11월 14% 급락, 역대 3번째 부진",
+  "summary_ko": "필라델피아 반도체지수는 금요일에 4.69% 반등했지만, 11월 한 달 동안 14.05% 떨어져 1999년 이후 세 번째로 나쁜 11월이 됐습니다. 같은 달 나스닥 종합지수는 5.14%, 엔비디아는 26.46% 하락했는데, 엔비디아로서는 최근 10년 중 두 번째로 나쁜 달이었습니다. 기사가 살펴본 AI 하드웨어 종목 10개 가운데 11월에 오른 곳은 아리스타 네트웍스 하나뿐이었습니다."
+ },
+ "https://fool.com/investing/2026/11/24/why-micron-stock-dove-today": {
+  "source": "The Motley Fool",
+  "title_ko": "마이크론 급락, 애널리스트 투자의견 하향",
+  "summary_ko": "BNP 파리바 애널리스트가 마이크론의 투자의견을 매수에서 중립으로 낮추고 목표주가도 1,700달러에서 775달러로 내렸습니다. 메모리 공급이 수요보다 빨리 늘어 2027년 중반쯤 판매 가격이 떨어질 수 있다는 판단입니다. 이 소식에 마이크론 주가는 장중 한때 12% 가까이 떨어졌습니다."
+ },
+ "https://www.webull.com/news/15979137025025024": {
+  "source": "24/7 Wall St. (Webull)",
+  "title_ko": "엔비디아 숨 고르기에 마이크론 7% 하락",
+  "summary_ko": "마이크론 주가가 오전 거래에서 약 7% 내린 658.98달러를 기록했습니다. 전날 크게 오른 엔비디아가 하락으로 돌아서자 AI 반도체 상승분 일부가 빠졌다는 설명입니다. 엔비디아가 SEC 조사를 받는다는 보도가 아직 확인되지 않은 가운데, 그동안 오른 주식을 팔아 이익을 챙기려는 매물도 함께 나왔습니다."
+ },
+ "https://satellitetoday.com/connectivity/2026/11/25/fcc-approves-spacexs-1-million-satellite-orbital-data-center-constellation": {
+  "source": "Via Satellite",
+  "title_ko": "FCC, 스페이스X 위성 100만 기 데이터센터 승인",
+  "summary_ko": "미국 연방통신위원회(FCC)가 스페이스X의 '스타마인드' 계획을 승인했습니다. 위성 100만 기를 띄워 우주에 데이터센터를 만드는 계획이며, 궤도 데이터센터 위성군이 승인된 것은 이번이 처음입니다. 아마존과 비아샛 등의 반대에도 몇 가지 예외가 허용됐고, 위성 고도는 500~1,002km로 정해졌으며 발사는 2027년부터 시작할 예정입니다."
+ },
+ "https://www.businesstoday.com.my/2026/11/28/ai-stocks-power-wall-street-higher-nasdaq-jumps-2-3/": {
+  "source": "Business Today",
+  "title_ko": "AI주 반등에 월가 상승, 나스닥 2.3%↑",
+  "summary_ko": "11월 28일 미국 3대 지수가 기술주와 AI주 반등에 힘입어 모두 올랐고, 나스닥은 2.31% 오른 24,129.50에 마감했습니다. 반도체주가 강했는데 샌디스크는 약 16% 올랐고, 이번 주 전체로는 S&P 500이 5.6%, 나스닥이 6.68% 상승했습니다. 그래도 11월 손실을 다 만회하지는 못했고, 시장은 12월 금리 인상 가능성을 거의 기정사실로 보는 분위기였습니다."
+ },
+ "https://aa.com.tr/en/economy/us-tech-stocks-rebound-as-chipmakers-recover-from-sharp-selloff/4140642": {
+  "source": "Anadolu Agency",
+  "title_ko": "급락 딛고 미국 기술주·반도체주 반등",
+  "summary_ko": "추수감사절 연휴가 끝난 11월 27일, AI 관련주에 매수세가 다시 들어오며 미국 기술주가 손실 일부를 만회했습니다. 마이크론과 AMD는 올랐지만, 엔비디아는 상하이 데이터센터에서 자사 블랙웰 칩이 발견됐다는 보도가 나온 뒤 1.6% 내렸습니다. 엔비디아는 이번 주 월요일 31% 넘게 뛰었다가 화요일 약 6% 밀렸고, 앤트로픽은 상장 뒤 처음으로 공모가 83달러 아래에서 장을 마쳤습니다."
  }
 }
