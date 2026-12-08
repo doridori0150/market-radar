@@ -406,5 +406,35 @@
   "why": "AI 칩 수요 전망을 둘러싼 불안이 줄어 메모리·장비주까지 매수가 번졌다",
   "url": "https://247wallst.com/investing/2026/11/24/chip-stocks-just-had-their-fourth-best-day-since-2000/",
   "v": 2
+ },
+ "KOSPI|2026-11-30": {
+  "title": "금융위, 증안펀드 확대·자금 투입 결정",
+  "why": "정부가 주가를 받쳐 줄 자금을 넣기로 하자 외국인이 반도체 대형주를 다시 대거 사들였다.",
+  "url": "https://supple.kr/news/cmx2y7c2w5p9bkwp8kxr366hl",
+  "v": 2
+ },
+ "KOSPI|2026-12-04": {
+  "title": "WSJ \"오픈AI 매출 두 달째 정체\" 보도",
+  "why": "AI 투자가 돈을 못 번다는 걱정이 커져 반도체 대형주에 외국인 매도가 몰렸다.",
+  "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1449671",
+  "v": 2
+ },
+ "SPX|2026-12-04": {
+  "title": "WSJ \"오픈AI 매출 목표 20% 미달\" 보도",
+  "why": "AI 인프라 투자 회수 우려로 시가총액이 큰 기술주가 함께 내려 지수를 끌어내렸다.",
+  "url": "https://fortune.com/2026/12/04/openai-revenue-stagnates-report-gpt-6-2-model/",
+  "v": 2
+ },
+ "NDX|2026-12-04": {
+  "title": "WSJ \"오픈AI 매출 목표 20% 미달\" 보도",
+  "why": "오픈AI 의존도가 큰 엔비디아·클라우드 종목이 급락해 기술주 지수를 끌어내렸다.",
+  "url": "https://fortune.com/2026/12/04/openai-revenue-stagnates-report-gpt-6-2-model/",
+  "v": 2
+ },
+ "SOX|2026-12-04": {
+  "title": "WSJ \"오픈AI 매출 목표 20% 미달\" 보도",
+  "why": "AI 칩 주문이 줄어들 수 있다는 신호로 읽혀 엔비디아 등 반도체주가 일제히 내렸다.",
+  "url": "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall",
+  "v": 2
  }
 }

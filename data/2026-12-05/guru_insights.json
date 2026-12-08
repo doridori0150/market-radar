@@ -1,0 +1,599 @@
+{
+ "gurus": [
+  {
+   "id": "ranto28",
+   "name": "메르(Mer)",
+   "subscribers": 412002,
+   "post_count": 13,
+   "summary": "증시 부양책과 AI·암호 이슈를 수급과 구조로 풀어 정리했다",
+   "stance": "이벤트 점검·관망",
+   "points": [
+    {
+     "text": "증안펀드 10조7,600억 원 납입이 11월 30일 시작됐고, SK하이닉스 자사주 매입 속도가 두 배로 빨라져 12월 17일께 끝날 것으로 봤다. 남은 10조 원으로 3차 매입이 나올 가능성이 가장 높다고 했다.",
+     "url": "https://blog.naver.com/ranto28/224499176543?fromRss=true&trackingCode=rss"
+    },
+    {
+     "text": "앤트로픽은 12~1월에 지수 편입 매수(약 190억 달러 추정)와 락업 해제 매도(12월 15일 약 333억 달러어치)가 번갈아 나오는 줄다리기 장세가 될 것으로 봤다.",
+     "url": "https://blog.naver.com/ranto28/224500694625?fromRss=true&trackingCode=rss"
+    },
+    {
+     "text": "AI가 암호를 위협한다는 정부·빅테크 발표를 두고 아직 깨진 것은 아니며, 깨지는 시점을 예측할 수 없게 된 것이라고 봤다. 공개키가 드러난 비트코인 약 700만 개가 먼저 위험하다고 짚었다.",
+     "url": "https://blog.naver.com/ranto28/224503424510?fromRss=true&trackingCode=rss"
+    },
+    {
+     "text": "데이터센터 사업자들이 주민 반발과 인허가 문제 때문에 가스터빈 대신 연료전지(SOFC)로 옮겨 가고 있으며, 머스크의 태세 전환도 그 흐름이라고 봤다.",
+     "url": "https://blog.naver.com/ranto28/224499688303?fromRss=true&trackingCode=rss"
+    },
+    {
+     "text": "산타랠리가 3년 연속 오지 않았다며, 산타가 오지 않은 해 뒤에 하락장이 온 경우가 많았다고 상기시켰다. 다만 국내 증시는 이 기간 오르내릴 확률이 반반이라고 했다.",
+     "url": "https://blog.naver.com/ranto28/224497652697?fromRss=true&trackingCode=rss"
+    }
+   ],
+   "mentions": [
+    "증안펀드",
+    "SK하이닉스",
+    "삼성전자",
+    "앤트로픽",
+    "비트코인",
+    "양자내성암호",
+    "연료전지",
+    "휴머노이드"
+   ],
+   "posts": [
+    {
+     "date": "2026-11-30",
+     "title": "삼성 휴머노이드 공개 임박, 삼성은 어떤 그림을 그리고 있을까?",
+     "url": "https://blog.naver.com/ranto28/224497059172?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "올해는 산타랠리가 올까?",
+     "url": "https://blog.naver.com/ranto28/224497652697?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "일본을 보면, 재건축이 다르게 보일지도 (feat 아파트 이야기 5)",
+     "url": "https://blog.naver.com/ranto28/224498423856?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "긴급 시장안정조치 A/S (feat 증안펀드, SK하닉 자사주 매입확대)",
+     "url": "https://blog.naver.com/ranto28/224499176543?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "일론 머스크는 데이터센터에 태세전환을 했나?",
+     "url": "https://blog.naver.com/ranto28/224499688303?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "앤트로픽 주가가 바닥을 찍고 올라오는 이유는?",
+     "url": "https://blog.naver.com/ranto28/224500694625?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "워렌 버핏 선생님의 명복을 빕니다.",
+     "url": "https://blog.naver.com/ranto28/224500740013?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "아파트 관리비는 얼마까지 올라갈까? (feat 아파트 이야기 6)",
+     "url": "https://blog.naver.com/ranto28/224501339118?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "네타냐후, 트럼프에게 뒤통수를 맞았나?",
+     "url": "https://blog.naver.com/ranto28/224502096487?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "워렌 버핏 수익률의 비밀 (feat 플로트 투자와 식사 거절한 썰)",
+     "url": "https://blog.naver.com/ranto28/224502044719?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "미국 정부와 빅테크 8개사가 동시에 움직였다. 무슨 일이 일어났나?",
+     "url": "https://blog.naver.com/ranto28/224503424510?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "일본 엔화가 요즘 왜 이럴까?",
+     "url": "https://blog.naver.com/ranto28/224504083345?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "일론 머스크의 뇌 임플란트, 뉴럴링크 근황",
+     "url": "https://blog.naver.com/ranto28/224504751534?fromRss=true&trackingCode=rss"
+    }
+   ]
+  },
+  {
+   "id": "boot",
+   "name": "boot",
+   "subscribers": 121212,
+   "post_count": 14,
+   "summary": "급등락 속에서도 나눠 사고 나눠 팔아 손실을 수익으로 돌렸다",
+   "stance": "분할 매수·분할 매도",
+   "points": [
+    {
+     "text": "지난주 약 1,000만 원 손실이던 계좌가 코스피 급등으로 약 300만 원 수익이 됐다. 오를 때마다 나눠 판 결과 현금이 7,000만 원을 넘었다고 했다.",
+     "url": "https://blog.naver.com/boot/224502452987?fromRss=true&trackingCode=rss"
+    },
+    {
+     "text": "비트코인 급락은 암호가 깨져서가 아니라 소문에 사람들이 흔들린 것이라고 봤다. 감당할 수 있는 만큼만 넣고, 겁이 나서 파는 일은 피하라고 했다.",
+     "url": "https://blog.naver.com/boot/224503486242?fromRss=true&trackingCode=rss"
+    },
+    {
+     "text": "자신은 비트코인을 산 값보다 싸게 판 적이 없어 확정 손실이 없다고 밝혔다. 앞으로도 감당할 수 있는 범위에서 조금씩 비중을 조절하겠다고 했다.",
+     "url": "https://blog.naver.com/boot/224504791450?fromRss=true&trackingCode=rss"
+    },
+    {
+     "text": "타이거 배당 커버드콜 액티브 ETF는 지수가 30% 가까이 떨어졌는데도 5개월간 약 600만 원의 분배금 덕분에 수익 구간이라고 전했다.",
+     "url": "https://blog.naver.com/boot/224501269266?fromRss=true&trackingCode=rss"
+    },
+    {
+     "text": "서울 아파트값이 95주 만에 0.01% 내렸다는 통계는 의미가 크지 않다고 봤다. 한 주 숫자보다 자기가 감당할 수 있는 빚인지를 먼저 보라고 했다.",
+     "url": "https://blog.naver.com/boot/224504742527?fromRss=true&trackingCode=rss"
+    }
+   ],
+   "mentions": [
+    "코스피",
+    "비트코인",
+    "타이거 배당 커버드콜 액티브 ETF",
+    "서울 아파트"
+   ],
+   "posts": [
+    {
+     "date": "2026-11-30",
+     "title": "무한리필집에서 '15번째 밥'을 시켰더니 생긴 일",
+     "url": "https://blog.naver.com/boot/224497738910?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "코스피 폭등! 내일은 플러스",
+     "url": "https://blog.naver.com/boot/224498510970?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "40대 이상은 후드티 금지",
+     "url": "https://blog.naver.com/boot/224499200677?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "날아갔던 1,000만 원이 돌아왔습니다.",
+     "url": "https://blog.naver.com/boot/224499308392?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "다영이의 팬 서비스",
+     "url": "https://blog.naver.com/boot/224500110048?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "어른들은 왜 '돈 얘기'만 나오면 입을 다물까?",
+     "url": "https://blog.naver.com/boot/224500686875?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "오마하의 현인 워런 버핏을 기리며",
+     "url": "https://blog.naver.com/boot/224500896148?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "주가가 30%나 하락했는데도 수익인 이유, 타이거 배당 커버드콜 액티브 ETF",
+     "url": "https://blog.naver.com/boot/224501269266?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "아침 출근길 4차선 도로에 차를 세우고 밥을 먹으러 간 커플",
+     "url": "https://blog.naver.com/boot/224502125149?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "총 수익 300만 원 돌파! 다시 내려도 좋아~",
+     "url": "https://blog.naver.com/boot/224502452987?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "비트코인 폭락! 만능열쇠가 나올지도 모른다'는 소문에 금고를 헐값에 던졌습니다.",
+     "url": "https://blog.naver.com/boot/224503486242?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "미친 코스피 대응법",
+     "url": "https://blog.naver.com/boot/224504231149?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "서울 집값 95주 만에 하락? 체중계 두 개에 올라가 봤습니다.",
+     "url": "https://blog.naver.com/boot/224504742527?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "비트코인 둠스데이에도 내가 단 1원도 잃지 않은 비결",
+     "url": "https://blog.naver.com/boot/224504791450?fromRss=true&trackingCode=rss"
+    }
+   ]
+  },
+  {
+   "id": "pokara61",
+   "name": "pokara61",
+   "subscribers": 106268,
+   "post_count": 16,
+   "summary": "유가가 안정되면 증시에 우호적이라 보고 연료전지·로봇·데이터센터 종목을 발굴했다",
+   "stance": "테마별 종목 발굴",
+   "points": [
+    {
+     "text": "EIA 전망대로 브렌트유가 2027년 4분기 77달러까지 내려가면 물가와 금리 인상에 제동이 걸려, 2027년이 증시에 우호적인 해가 될 가능성이 높다고 봤다.",
+     "url": "https://blog.naver.com/pokara61/224497864575?fromRss=true&trackingCode=rss"
+    },
+    {
+     "text": "증안펀드는 시가총액의 0.5% 남짓이라 부족하다며 100조 원 약정론에 동의했다. 공매도를 한시적으로 막지 않으면 실효성이 떨어지고, 매수 자금의 절반이 삼성전자·SK하이닉스로 쏠린다는 점도 지적했다.",
+     "url": "https://blog.naver.com/pokara61/224498445539?fromRss=true&trackingCode=rss"
+    },
+    {
+     "text": "스페이스X의 블룸에너지 연료전지 4.3GW 허가 신청을 데이터센터 전원의 표준이 바뀌는 신호로 봤다. 국내에서는 비나텍·코세스·티앤이코리아가 가장 민감하게 움직일 것으로 짚었다. 다만 아직 계약이 아닌 허가 신청 단계라고 덧붙였다.",
+     "url": "https://blog.naver.com/pokara61/224500121599?fromRss=true&trackingCode=rss"
+    },
+    {
+     "text": "2027년은 로봇의 해가 될 가능성이 높다며, 수주가 매출로 바뀌는 국내 구동부품주를 공략하자고 했다.",
+     "url": "https://blog.naver.com/pokara61/224501818510?fromRss=true&trackingCode=rss"
+    },
+    {
+     "text": "RFHIC는 방산·광통신·무선통신 세 사업이 모두 좋다며, 포트폴리오에 일정 비중을 담아 둘 중장기 종목이라고 했다.",
+     "url": "https://blog.naver.com/pokara61/224502405450?fromRss=true&trackingCode=rss"
+    }
+   ],
+   "mentions": [
+    "블룸에너지",
+    "삼성SDI",
+    "LG에너지솔루션",
+    "나노신소재",
+    "KH바텍",
+    "GS",
+    "RFHIC",
+    "로봇 부품주"
+   ],
+   "posts": [
+    {
+     "date": "2026-11-30",
+     "title": "27년 국제유가 하락 전망 : 증시에 우호적 변수!",
+     "url": "https://blog.naver.com/pokara61/224497864575?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "증안펀드 장세 : 규모 확대 논의. 공매도 규제 없이 실효성 있을까?",
+     "url": "https://blog.naver.com/pokara61/224498445539?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "앤트로픽 16% 급등, 11월 마지막 날 기술주가 돌아왔다",
+     "url": "https://blog.naver.com/pokara61/224499220791?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "ESS, 태양전지, KH바텍, GS, 데이터센터 관련주.",
+     "url": "https://blog.naver.com/pokara61/224499493283?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "스페이스X, 연료전지 발전 추진 : 국내 블룸에너지 밸류체인 핵심 주식들 리스트",
+     "url": "https://blog.naver.com/pokara61/224500121599?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "젠슨 황 하원 출석한 날, 반도체 지수 4.7% 상승.",
+     "url": "https://blog.naver.com/pokara61/224500709828?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "가온전선, 피에스케이홀딩스, 나노신소재, GS건설.",
+     "url": "https://blog.naver.com/pokara61/224501011922?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "2027년 로봇산업 지형도 : 내년은 로봇주 해가 될 가능성이 높다!",
+     "url": "https://blog.naver.com/pokara61/224501818510?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "다우 7거래일 연속 상승. 나스닥은 엔비디아 발목으로 하락.",
+     "url": "https://blog.naver.com/pokara61/224502153865?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "RFHIC, 셀트리온, 화장품 산업.",
+     "url": "https://blog.naver.com/pokara61/224502405450?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "현대모비스 : 로봇 거품이 다 빠졌고 CES가 온다. 로봇 부품사업 가치와 BD 지분가치에 대해서.",
+     "url": "https://blog.naver.com/pokara61/224502968260?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "AI가 흔든 '암호 신뢰'…비트코인 급락, 보안주·메모리주 급등",
+     "url": "https://blog.naver.com/pokara61/224503513727?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "보안주 밸류체인 총정리 : 미국 정부 경고와 비트코인 폭락 사태 관련.",
+     "url": "https://blog.naver.com/pokara61/224503582496?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "오픈AI 매출 정체와 젠슨 황 청문회 후폭풍으로 약세 반전.",
+     "url": "https://blog.naver.com/pokara61/224504073062?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "엔비디아 분기 보고서 제출 지연, 오픈AI 매출 정체. 반도체지수 6.6% 급락",
+     "url": "https://blog.naver.com/pokara61/224504732603?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "블룸에너지, 이수스페셜티케미컬, 한화비전",
+     "url": "https://blog.naver.com/pokara61/224505124921?fromRss=true&trackingCode=rss"
+    }
+   ]
+  },
+  {
+   "id": "tosoha1",
+   "name": "tosoha1",
+   "subscribers": 65418,
+   "post_count": 1,
+   "summary": "AI 확산에도 흔들리지 않을 사업으로 스포티파이를 꼽았다",
+   "stance": "AI 순방향 우량주 탐색",
+   "points": [
+    {
+     "text": "음악은 주로 다른 일을 하면서 듣고, 옛 노래 소비도 늘고 있어 흥행 리스크가 적다고 봤다. 이용자들이 에이전트로 구독을 해지할 위험도 낮다고 했다.",
+     "url": "https://blog.naver.com/tosoha1/224504310783?fromRss=true&trackingCode=rss"
+    },
+    {
+     "text": "AI 음악이 늘어나면 메이저 음반사의 협상력은 약해지고, 이용자를 가장 많이 쥔 스포티파이가 유리해질 것으로 봤다.",
+     "url": "https://blog.naver.com/tosoha1/224504310783?fromRss=true&trackingCode=rss"
+    },
+    {
+     "text": "향후 12개월 예상 PER 30~35배라 싸지는 않지만, 사업이 안정적이고 지배력이 갈수록 강해진다는 점에서 안정적인 선택이라고 평가했다.",
+     "url": "https://blog.naver.com/tosoha1/224504310783?fromRss=true&trackingCode=rss"
+    }
+   ],
+   "mentions": [
+    "스포티파이",
+    "AI 음악",
+    "멜론",
+    "텐센트 뮤직"
+   ],
+   "posts": [
+    {
+     "date": "2026-12-04",
+     "title": "몇 개의 그래프들 - Spotify - 그래도 AI에 순방향일 서비스",
+     "url": "https://blog.naver.com/tosoha1/224504310783?fromRss=true&trackingCode=rss"
+    }
+   ]
+  },
+  {
+   "id": "troilos",
+   "name": "troilos",
+   "subscribers": 23144,
+   "post_count": 34,
+   "summary": "연금·정년 이슈를 주로 다뤘고, 반도체 대형주와 금값도 짚었다",
+   "stance": "노후 현금흐름 점검",
+   "points": [
+    {
+     "text": "국민연금 기금이 3분기에 약 202조 원 줄었고 그중 108조 원이 국내주식에서 빠졌다. 그래도 9월까지 누적 수익률은 13.28%로 플러스이고, 예상수령액은 기금 수익률과 상관없다고 설명했다.",
+     "url": "https://blog.naver.com/troilos/224497576279?fromRss=true&trackingCode=rss"
+    },
+    {
+     "text": "SK하이닉스 주가를 두고 30% 올랐지만 아직 반토막이라며, 지금 팔지 들고 갈지를 다뤘다. 본문은 제목만 확인된다.",
+     "url": "https://blog.naver.com/troilos/224502923266?fromRss=true&trackingCode=rss"
+    },
+    {
+     "text": "삼성전자 주가는 남은 최대 75조 원을 돌려받는 방식이 갈리는 1월 말이 고비라고 봤다. 본문은 제목만 확인된다.",
+     "url": "https://blog.naver.com/troilos/224502886747?fromRss=true&trackingCode=rss"
+    },
+    {
+     "text": "112만 원에 산 금 한 돈이 68만 원대로 떨어진 상황에서, 전망을 믿고 버티는 게 맞는지 다뤘다. 본문은 제목만 확인된다.",
+     "url": "https://blog.naver.com/troilos/224501191296?fromRss=true&trackingCode=rss"
+    }
+   ],
+   "mentions": [
+    "국민연금 기금",
+    "SK하이닉스",
+    "삼성전자",
+    "금",
+    "65세 정년연장",
+    "기초연금"
+   ],
+   "posts": [
+    {
+     "date": "2026-11-30",
+     "title": "\"1969~1973년생은 이제 한숨 돌리겠네\" 65세 정년연장, 노사 합의 없이 가는 길이 생겼다",
+     "url": "https://blog.naver.com/troilos/224497547756?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "\"1964~1967년생은 결국 못 버텼네\" 국민연금 조기수령 15만9천명이 먼저 받은 진짜 이유",
+     "url": "https://blog.naver.com/troilos/224497518456?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "\"65세 넘은 공무원 출신은 웃겠네\" 기초연금, 내년부터 막혀 있던 문 하나 열린다는데",
+     "url": "https://blog.naver.com/troilos/224497552973?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "\"1969~1976년생은 속 타겠네\" 국민연금 202조 증발, 예상수령액 그대로 믿어도 될까",
+     "url": "https://blog.naver.com/troilos/224497576279?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "\"1969~1973년생은 마냥 못 웃겠네\" 65세 정년연장 돼도 월급은 '이것'에 달렸다는데",
+     "url": "https://blog.naver.com/troilos/224497595730?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "국민연금 수령나이 5년 앞당겼더니 월 132만→93만원... 그래도 택한 이유",
+     "url": "https://blog.naver.com/troilos/224498601318?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "\"1968~1973년생은 조만간 운명 갈리겠네\" 65세 정년연장, 노사 합의 없어도 밀어붙인다는데",
+     "url": "https://blog.naver.com/troilos/224500147487?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "기초연금 38만원 못 받는 290만명 기준선 따로 있다는데",
+     "url": "https://blog.naver.com/troilos/224500179689?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "\"1965~1968년생 고민 깊어지겠네\" 국민연금 조기수령, 우르르 몰렸던 그 해가 2028년에 또 온다는데",
+     "url": "https://blog.naver.com/troilos/224500192153?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "\"1970~1985년생 연말 바빠지겠네\" 개인연금 세액공제, 148만원 말고 한 칸 더 남았다는데",
+     "url": "https://blog.naver.com/troilos/224500221826?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "브랜드 블로그 관리 대행 요즘 사장님들이 업체 안 쓰는 이유",
+     "url": "https://blog.naver.com/troilos/224500615001?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "\"1969~1976년생은 한숨 나오겠네\" 국민연금 예상수령액, 진짜 고비는 76세부터라는데",
+     "url": "https://blog.naver.com/troilos/224500275493?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "\"1969년생부터는 70%라도 후회 안 한다?\" 국민연금 수령나이 전에 조기수령 해야 이득인 사람 있다는데",
+     "url": "https://blog.naver.com/troilos/224500364398?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "\"한 해 차이로 잘렸네\" 65세 정년연장, 출생연도 한 줄로 갈렸다",
+     "url": "https://blog.naver.com/troilos/224500474188?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "\"55조~75조원 놔두고 뭘 고민해\" 삼성전자 주가보다 내년 1월이 더 기다려진다",
+     "url": "https://blog.naver.com/troilos/224501180919?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "\"112만원 주고 산 한 돈이 68만원대\" 국제 금값 시세 이 정도면 전망 믿고 버티는 게 맞나",
+     "url": "https://blog.naver.com/troilos/224501191296?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "\"내 계좌는 젠슨 황 입에\" SK하이닉스 주가, 3일 밤 갈린다",
+     "url": "https://blog.naver.com/troilos/224501662506?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "\"1963년생까지 1월 통장 다르겠네\" 국민연금 예상수령액, 인상 폭 갈리는 숫자 나왔다는데",
+     "url": "https://blog.naver.com/troilos/224502652703?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "\"1968~1972년생 한숨 돌리겠네\" 65세 정년연장, 재고용 빠지는 사유 4가지 나왔다는데",
+     "url": "https://blog.naver.com/troilos/224502679849?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "국민연금 조기수령 \"1965~1968년생 고민 깊어지겠네\" 100만 명 몰린 나이라는데",
+     "url": "https://blog.naver.com/troilos/224502857011?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "\"1월 말이 고비겠네\" 삼성전자 주가, 남은 최대 75조 돌려받는 방식 갈린다는데",
+     "url": "https://blog.naver.com/troilos/224502886747?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "\"30% 올랐는데 아직 반토막이네\" SK하이닉스 주가, 지금 팔지 들고 갈지 갈리는 이유",
+     "url": "https://blog.naver.com/troilos/224502923266?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "\"역대급이 아니라 존폐 위기다\" 청년미래적금 특단의 조치 한다는데",
+     "url": "https://blog.naver.com/troilos/224503206828?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "\"1968~1972년생 공무원 그대로네\" 65세 정년연장, 통과돼도 정년 안 바뀌는 이유",
+     "url": "https://blog.naver.com/troilos/224503517178?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "\"60세 넘으면 보험료 2배라니\" 국민연금 예상수령액, 계속 일해도 갈리는 이유",
+     "url": "https://blog.naver.com/troilos/224503527611?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "\"연말정산 1400만원까지 공제라니\" 월세 세액공제... 언제 낸 월세부터 달라질까",
+     "url": "https://blog.naver.com/troilos/224503604048?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "\"53세에 나와서 12년 버텨야\" 국민연금 수령나이, 1969~1976년생 갈린다는데",
+     "url": "https://blog.naver.com/troilos/224503653241?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "\"30년 묶인 100만원 풀렸네\" 연말정산 부양가족 소득공제... 얼마나 오를까?",
+     "url": "https://blog.naver.com/troilos/224503858548?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "\"1965~1974년생 갈리는 선\" 국민연금 조기수령, 다시 일하면 연금 끊길 수도 있다는데",
+     "url": "https://blog.naver.com/troilos/224504073788?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "\"운동하는 직장인 30% 챙겨야\" 연말정산 소득공제, 다니는 곳 따라 0원 된다는데",
+     "url": "https://blog.naver.com/troilos/224505187446?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "\"1964~1974년생 10년 채우겠네\" 국민연금 수령나이, 일시금 받았던 사람은 갈린다는데",
+     "url": "https://blog.naver.com/troilos/224505205235?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "\"중소기업 1968~1972년생 웃겠네\" 65세 정년연장, 회사 크기 상관없이 늘어난다는데",
+     "url": "https://blog.naver.com/troilos/224505347348?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "\"월요일 18만원 깨지겠네\" 삼성전자 주가, 금요일 밤 미국에서 또 터졌다는데",
+     "url": "https://blog.naver.com/troilos/224505352704?fromRss=true&trackingCode=rss"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "\"1965~1972년생 더는 못 붓겠네\" 국민연금 조기수령, 신청하는 순간 닫히는 문 있다는데",
+     "url": "https://blog.naver.com/troilos/224505406822?fromRss=true&trackingCode=rss"
+    }
+   ]
+  }
+ ],
+ "common": [
+  {
+   "title": "증안펀드·자사주 반등",
+   "point": "메르와 포카라는 증안펀드와 SK하이닉스 자사주 매입을 이번 주 반등의 배경으로 봤고, boot는 그 반등을 계좌 회복과 분할 매도 기회로 썼다.",
+   "body": "메르는 10조7,600억 원 납입이 시작됐고, SK하이닉스가 하루 자사주 매입량을 70만 주로 두 배 늘린 점을 짚었다. 2차 매입이 끝나면 10조 원 규모 3차 매입이 나올 수 있다고도 봤다. 포카라는 20조 원 정도로는 부족하다며 '최소 100조 원' 주장에 손을 들었고, 펀드를 집행하는 동안 공매도를 막지 않으면 외국인이 이를 출구로 쓸 수 있다고 지적했다. boot는 1,000만 원 손실이던 계좌가 플러스로 돌아섰고, 오를 때마다 나눠 팔아 현금이 7,000만 원을 넘었다고 전했다."
+  },
+  {
+   "title": "AI 암호 경고와 비트코인",
+   "point": "메르·boot·포카라 모두 이번 암호 경고를 '당장 깨졌다'가 아니라 '언제 깨질지 모른다'는 불확실성으로 봤다. 대응은 서로 달랐다.",
+   "body": "메르는 NSA 지침과 빅테크 8개사 공동성명을 정리하면서, 공개키가 이미 드러난 비트코인 약 700만 개를 위험 요소로 꼽았다. boot는 이번 급락을 사실이 아닌 소문에 따른 투매로 보고, 감당할 만큼만 넣고 팔지 않는다는 원칙을 지켰다. 포카라는 확인되지 않은 소문이라고 선을 그으면서도 보안주가 크게 오른 흐름을 짚었고, 보안주 밸류체인 글을 따로 냈다."
+  },
+  {
+   "title": "연료전지·휴머노이드 주목",
+   "point": "메르와 포카라는 데이터센터 전력원이 연료전지로 옮겨 가는 흐름과 삼성 휴머노이드를 함께 다뤘다. 다만 메르는 구조를 설명하는 데 그쳤고, 포카라는 관련 종목까지 짚었다.",
+   "body": "메르는 주민 반발 때문에 머스크도 연료전지(SOFC)로 돌아섰다고 봤고, CES 2027 삼성 휴머노이드는 로봇 손의 정밀 작업 능력을 봐야 한다고 했다. 포카라는 스페이스X의 블룸에너지 4.3GW 허가 신청을 계기로 국내 부품사를 정리했다. 또 2027년은 로봇 구동부품주가 실적으로 증명하는 해가 될 것이라며 '로봇의 해'를 전망했다."
+  }
+ ]
+}
